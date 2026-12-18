@@ -99,12 +99,7 @@ function Home() {
               <h2>{t("home.contact")}</h2>
               <p>{t("home.supportText")}</p>
               <div className="contact-info">
-                <div>
-                  <strong>Email:</strong> tovilara5@gmail.com
-                </div>
-                <div>
-                  <strong>WhatsApp:</strong> +57 3117924283
-                </div>
+                
               </div>
             </div>
           </div>
