@@ -117,17 +117,6 @@ function Login() {
             {loading ? <span className="spinnerLogin"></span> : "Ingresar"}
           </button>
         </form>
-
-        <div className="login-contact">
-          Si necesitas acceso,{" "}
-          <a
-            href="https://wa.me/573117924283?text=Hola,%20quiero%20acceso%20al%20panel%20de%20codigos"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            contáctame aquí
-          </a>
-        </div>
        {/*<div className="resetLink">
   <a href="/reset-password">¿Olvidaste tu contraseña?</a>
 </div>*/}
