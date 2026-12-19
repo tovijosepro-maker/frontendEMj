@@ -222,7 +222,6 @@ function Home() {
             <i className="bi bi-whatsapp hm-contact-icon" />
             <h4>{t("home.supportCard.title")}</h4>
             <p>{t("home.supportCard.description")}</p>
-            </a>
           </div>
         </div>
       </div>
